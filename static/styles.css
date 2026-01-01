@@ -1,0 +1,102 @@
+/* Reset dasar agar tampilan konsisten di semua browser */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font yang lebih modern */
+    background-color: #e9ecef; /* Latar belakang abu-abu terang */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 400px; /* Membatasi lebar agar tidak terlalu melebar */
+}
+
+.login-box {
+    background-color: #ffffff; /* Kotak putih */
+    padding: 40px;
+    border-radius: 12px; /* Sudut melengkung */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* Bayangan halus agar terlihat melayang */
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+/* Efek saat kolom input diklik */
+.input-group input:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background-color: #4a90e2; /* Warna biru yang bagus */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Efek saat tombol disorot mouse */
+.btn-login:hover {
+    background-color: #357abd;
+}
+
+.result-box {
+    margin-top: 30px;
+    background-color: #d4edda; /* Warna hijau muda */
+    color: #155724; /* Warna teks hijau tua */
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animasi sederhana agar hasil muncul perlahan */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
